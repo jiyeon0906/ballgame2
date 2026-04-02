@@ -1,0 +1,31 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #fff5f0;
+}
+
+h1 {
+  color: #d2691e;
+}
+
+#info {
+  margin: 10px;
+  font-size: 20px;
+}
+
+#game-area {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  background: #ffe4c4;
+  border: 3px solid #d2691e;
+  overflow: hidden;
+}
+
+.item {
+  position: absolute;
+  font-size: 40px;
+  cursor: pointer;
+  user-select: none;
+}
